@@ -297,8 +297,6 @@ final class CameraManager: NSObject, ObservableObject {
     }
 }
 
-extension CameraManager: @unchecked Sendable {}
-
 private extension CMTime {
     var seconds: Double {
         guard flags.contains(.valid) else { return 0 }

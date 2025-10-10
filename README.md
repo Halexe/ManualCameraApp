@@ -12,10 +12,10 @@ ManualCameraApp は、ISO・シャッタースピード・焦点距離をマニ�
 
 ## セットアップ
 
-1. リポジトリをクローンします。
-2. `ManualCameraApp.xcodeproj` を Xcode で開きます。
-3. 初回ビルド時に自動的に表示されるチーム設定ダイアログで、利用する Apple ID を選択してください（`Signing & Capabilities` タブからも設定可能です）。
-4. 実機を接続し、ターゲットデバイスを選択してビルド＆実行します。
+1. リポジトリをクローンし、Xcode で新規 iOS App プロジェクトを作成します（SwiftUI + Storyboard なし）。
+2. `ManualCameraApp` ディレクトリ以下のファイルをプロジェクトに追加します。
+3. プロジェクトの Info.plist を本リポジトリの `Resources/Info.plist` 内容と統合します。
+4. 実機ビルド前に `NSCameraUsageDescription` を含むことを確認してください。
 
 > **注意**: iPhone のハードウェア仕様上、絞り値 (f 値) はレンズごとに固定されています。本アプリでは利用可能なレンズを切り替えることで実質的に異なる f 値を選択できるようにしています。
 

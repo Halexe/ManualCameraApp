@@ -74,7 +74,7 @@ struct LensSelector: View {
                     }
                 }
                 .pickerStyle(.segmented)
-                .onChange(of: cameraManager.selectedLensID) { newValue in
+                .onChange(of: cameraManager.selectedLensID) { _, newValue in
                     Task { await cameraManager.switchLens(to: newValue) }
                 }
             }
